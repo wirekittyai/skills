@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: Wirekitty
+  short_description: Create or revise Wirekitty wireframes through the hosted create API using the embedded shorthand reference.
+  default_prompt: Follow the embedded Wirekitty shorthand reference, send the canonical { screens: [...] } payload to the hosted Wirekitty create API, trust the returned previewUrl, and return or open it. Reuse updateWireframeId for in-place revisions. If the API returns an error or an invalid response, stop and surface that error.
